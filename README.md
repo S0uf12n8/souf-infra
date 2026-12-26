@@ -2,7 +2,7 @@
 
 Personal portfolio — CS student building toward DevOps/DevSecOps. Terminal/infra aesthetic: the site presents itself as a system you're SSH'd into, not a resume page.
 
-**Live:** not deployed yet
+**Live:** https://souf-infra.vercel.app
 **Repo:** github.com/S0uf12n8/souf-infra
 
 ## Stack
