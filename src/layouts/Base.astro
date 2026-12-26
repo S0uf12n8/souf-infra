@@ -17,7 +17,7 @@ const { locale, prefix, t } = langProps(localeRaw);
 const title = t.siteTitle;
 const description = t.siteDescription;
 
-const origin = process.env.PORTFOLIO_URL || 'https://YOUR-DOMAIN-PLACEHOLDER.example';
+const origin = import.meta.env.SITE.replace(/\/$/, '');
 
 const canonicalPath = localizedHref(locale, locale, path);
 
@@ -71,7 +71,7 @@ const hreflangLinks = locales.map((l) => ({
       property="og:description"
       content={description}
     />
-    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image" content={`${origin}/og-image.png`} />
     <meta property="og:locale" content={t.ogLocale} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />

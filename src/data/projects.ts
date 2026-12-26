@@ -37,8 +37,8 @@ export const stackTools: StackTool[] = [
   { tool: 'TypeScript',       icon: 'typescript', status: 'RUNNING', project: 'acomed-mobile',    brief: "Type safety across the app's screens and sync services." },
   { tool: 'React Native',     icon: 'react',      status: 'RUNNING', project: 'acomed-mobile',    brief: 'Core framework for the offline-first audit UI.' },
   { tool: 'Expo (SDK 54)',    icon: 'expo',       status: 'RUNNING', project: 'acomed-mobile',    brief: 'Build tooling and device APIs (camera, storage).' },
-  { tool: 'JavaScript',       icon: 'javascript', status: 'RUNNING', project: 'cvbuilder',         brief: 'Core logic for the resume builder and ATS-suggestion engine.' },
-  { tool: 'HTML/CSS',         icon: 'html5',      status: 'RUNNING', project: 'cvbuilder',         brief: 'Structure and styling for the builder UI.' },
+  { tool: 'JavaScript',       icon: 'javascript', status: 'RUNNING', project: 'ouatkrazn',         brief: 'React screens of the offline water association app.' },
+  { tool: 'HTML/CSS',         icon: 'html5',      status: 'RUNNING', project: 'ouatkrazn',         brief: 'Layout and styling, for both French and Arabic screens.' },
   { tool: 'Docker',           icon: 'docker',     status: 'RUNNING', project: 'homelab-as-code',  brief: 'Containerizing services on the homelab nodes.' },
   { tool: 'Docker Compose',   icon: 'docker',     status: 'RUNNING', project: 'homelab-as-code',  brief: 'Multi-container orchestration, automated via Ansible.' },
   { tool: 'Ansible',          icon: 'ansible',    status: 'RUNNING', project: 'homelab-as-code',  brief: 'Linux hardening and infrastructure provisioning playbooks.' },
@@ -56,20 +56,36 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    name: 'CVBuilder',
+    name: 'TransLogix API',
     description:
-      'A resume-building tool where the AI assistance runs entirely client-side. TensorFlow.js handles content suggestions and ATS-keyword analysis in the browser, so no resume data is ever sent to a server. Exports to PDF, DOCX, or HTML, with template-based formatting.',
-    stack: ['HTML/CSS/JS', 'TensorFlow.js'],
-    status: 'PUBLIC',
-    url: 'https://github.com/S0uf12n8/CVBuilder',
+      "The server side of a road-freight tool: missions, vehicles and drivers, with access decided on the server instead of on each PC. If two people book the same truck at the same moment, only one succeeds. Five roles, account lockout and an audit log; daily encrypted backups; and a pipeline that tests on a real MySQL, scans for secrets and vulnerabilities, and restores a backup on every build. Written alone, after the team desktop app it is based on.",
+    stack: ['Java 21', 'Spring Boot', 'MySQL', 'Docker', 'GitHub Actions'],
+    status: 'IN PROGRESS',
+    url: null,
   },
   {
     name: 'Homelab-as-Code',
     description:
-      "A production-inspired homelab, built and documented as Infrastructure as Code rather than manually configured. The guiding constraint: if it's not in Git, it doesn't exist. Linux hardening (SSH key auth, UFW, Fail2Ban, automatic security updates) is fully automated via Ansible; containerized workloads via Docker are in active buildout, with Kubernetes, GitOps, and observability tooling staged as the next phases. Every change is incremental, reproducible, and version-controlled by design.",
-    stack: ['Ansible', 'Docker', 'Oracle Cloud', 'Ubuntu Server'],
+      "Servers on Oracle Cloud, managed as Infrastructure as Code. The guiding constraint: if it's not in Git, it doesn't exist. Ansible automates the Linux hardening (SSH key auth, UFW, Fail2Ban, automatic security updates) and the Docker services. GitHub Actions checks the playbooks, builds the image and deploys the exact commit. Kubernetes and Argo CD are in progress; observability comes next.",
+    stack: ['Ansible', 'Docker', 'GitHub Actions', 'Kubernetes', 'Oracle Cloud'],
     status: 'IN PROGRESS',
     url: 'https://github.com/S0uf12n8/homelab-as-code',
+  },
+  {
+    name: 'TransLogix',
+    description:
+      "A desktop application for a small road-freight company: missions, vehicle and driver assignment, invoicing, HR and a driver workspace. It refuses overlapping assignments and links every delivered mission to its invoice. Built by a team of six as a university project; I led the GitHub project and worked on administration, the dashboard and users.",
+    stack: ['Java 21', 'JavaFX', 'MySQL', 'Maven'],
+    status: 'PRIVATE',
+    url: null,
+  },
+  {
+    name: 'Ouatkrazn',
+    description:
+      "An offline web app that runs a water association: members, meter readings, bills, payments and reports, in French and Arabic. It starts with a double-click on Windows, with nothing to install, and keeps its data on the computer.",
+    stack: ['Python', 'Flask', 'React', 'SQLite'],
+    status: 'PUBLIC',
+    url: 'https://github.com/S0uf12n8/ouatkrazn-public',
   },
   {
     name: 'rpg-combat-cpp',

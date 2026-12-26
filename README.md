@@ -2,7 +2,7 @@
 
 Personal portfolio — CS student building toward DevOps/DevSecOps. Terminal/infra aesthetic: the site presents itself as a system you're SSH'd into, not a resume page.
 
-**Live:** TODO — add Vercel URL once deployed
+**Live:** not deployed yet
 **Repo:** github.com/S0uf12n8/souf-infra
 
 ## Stack
@@ -60,12 +60,11 @@ Auto-deploys on push to `main` via Vercel (zero-config Astro detection). No manu
 
 Edit `src/data/projects.ts` — add an entry with `name`, `description`, `stack[]`, `status`, and `url`. The Lab grid and detail pop-out both read from this file; no component changes needed for new entries.
 
-## TODO
+## Before going live
 
-- [ ] CVBuilder entry — pull real description/stack from the repo, currently placeholder
-- [ ] LinkedIn URL
-- [ ] Formspree endpoint (currently placeholder form action)
-- [ ] "Infra Lab" project card — add once there's an actual working artifact (Docker/k3s/CI-CD sandbox), not before
+- Set `PORTFOLIO_URL` only for a custom domain. On Vercel, the site address is picked up automatically.
+- Set `PUBLIC_FORMSPREE_URL` to show the contact form. Without it, the form stays hidden.
+- The CV is `public/cv.pdf`. Replace that file to update it.
 
 ## License
 

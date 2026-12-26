@@ -87,6 +87,6 @@ export function localizedHref(
 export function alternates(current: Locale, path: string, hash = '') {
   return locales.map((l) => ({
     hrefLang: l,
-    href: `https://YOUR-DOMAIN-PLACEHOLDER.example${localizedHref(l, current, path, hash)}`,
+    href: `${import.meta.env.SITE.replace(/\/$/, '')}${localizedHref(l, current, path, hash)}`,
   }));
 }

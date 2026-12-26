@@ -7,6 +7,9 @@ interface Props {
 }
 const { t } = Astro.props;
 
+// The form appears only when PUBLIC_FORMSPREE_URL is set, so it can never be a dead form.
+const formUrl = import.meta.env.PUBLIC_FORMSPREE_URL;
+
 const links = [
   { label: 'GitHub', url: 'https://github.com/S0uf12n8', display: 'github.com/S0uf12n8' },
   { label: 'LinkedIn', url: 'https://www.linkedin.com/in/soufiane-oulkadi/', display: 'linkedin.com/in/soufiane-oulkadi' },
@@ -36,10 +39,11 @@ const links = [
             )}
           </p>
         ))}
-        <p class="comms-line"><span class="caret">></span> {t.comms.orSend}</p>
+        {formUrl && <p class="comms-line"><span class="caret">></span> {t.comms.orSend}</p>}
       </div>
     </div>
 
+    {formUrl && (
     <div class="terminal-window">
       <div class="terminal-chrome">
         <span class="dot dot-red"></span>
@@ -48,7 +52,7 @@ const links = [
         <span class="terminal-title">compose</span>
       </div>
       <div class="terminal-body">
-        <form class="contact-form" action="TODO_FORMSPREE_URL" method="POST">
+        <form class="contact-form" action={formUrl} method="POST">
           <div class="form-row">
             <label class="form-label" for="comms-name">{t.comms.formName}</label>
             <input class="form-input" type="text" id="comms-name" name="name" required autocomplete="name" placeholder="$ " />
@@ -67,6 +71,7 @@ const links = [
         </form>
       </div>
     </div>
+    )}
   </div>
   </div>
 </section>

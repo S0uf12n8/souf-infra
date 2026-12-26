@@ -1,8 +1,11 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-// TODO: replace with the final production domain once it's live.
-const SITE_URL = 'https://YOUR-DOMAIN-PLACEHOLDER.example';
+// Public address of the site: set PORTFOLIO_URL for a custom domain.
+// On Vercel, the project's production domain is used automatically.
+const vercelDomain = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const SITE_URL =
+  process.env.PORTFOLIO_URL || (vercelDomain ? `https://${vercelDomain}` : 'http://localhost:4321');
 
 // Injected at build start so the footer's "last deployed" timestamp is the
 // actual build time, not a hardcoded string that goes stale.

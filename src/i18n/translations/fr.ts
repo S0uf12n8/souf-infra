@@ -127,13 +127,21 @@ const fr: Dictionary = {
       description:
         "Une plateforme d'audit pensé offline-first pour un workflow d'inspection terrain du ministère de la Santé, où la connectivité réseau est l'exception plutôt que la règle. Toutes les actions clés — chargement des modèles, saisie des formulaires, capture des preuves — fonctionnent intégralement hors ligne ; la synchronisation est une opération différée résolue côté serveur par résolution de conflit Last-Write-Wins contre un backend Node.js/PostgreSQL. La file d'attente de sync se dédoublonne sur une clé composite, donc des éditions répétées du même champ ne produisent jamais d'écritures en double. Construit avec React Native, Expo SDK 54 et TypeScript, et documenté avec la même rigueur qu'il est développé : les limitations connues (stockage des jetons non chiffré, pas encore de couverture de tests automatisés) sont suivies ouvertement plutôt que cachées.",
     },
-    cvBuilder: {
+    tlxApi: {
       description:
-        "Un outil de création de CV dont l'assistance IA tourne entièrement côté client. TensorFlow.js gère les suggestions de contenu et l'analyse des mots-clés ATS dans le navigateur, de sorte qu'aucune donnée de CV n'est jamais envoyée à un serveur. Export vers PDF, DOCX ou HTML, avec une mise en forme par modèle.",
+        "La partie serveur d'un outil de transport routier : missions, véhicules et chauffeurs, avec des droits d'accès décidés sur le serveur et non sur chaque PC. Si deux personnes réservent le même camion au même moment, une seule réussit. Cinq rôles, verrouillage des comptes et journal d'audit ; sauvegardes chiffrées quotidiennes ; et un pipeline qui teste sur un vrai MySQL, recherche les secrets et les vulnérabilités, et restaure une sauvegarde à chaque build. Écrite seul, après l'application de bureau réalisée en équipe dont elle s'inspire.",
+    },
+    tlx: {
+      description:
+        "Une application de bureau pour une petite entreprise de transport routier : missions, affectation des véhicules et des chauffeurs, facturation, RH et espace chauffeur. Elle refuse les affectations qui se chevauchent et relie chaque mission livrée à sa facture. Réalisée à six dans le cadre d'un projet universitaire ; j'ai piloté le projet GitHub et travaillé sur l'administration, le tableau de bord et les utilisateurs.",
+    },
+    ouat: {
+      description:
+        "Une application web hors ligne pour gérer une association d'eau : adhérents, relevés de compteurs, factures, paiements et rapports, en français et en arabe. Elle se lance d'un double-clic sous Windows, sans rien installer, et garde ses données sur l'ordinateur.",
     },
     homelab: {
       description:
-        "Un homelab inspiré de la production, construit et documenté en Infrastructure as Code plutôt que configuré à la main. La contrainte directrice : si ce n'est pas dans Git, ça n'existe pas. Le durcissement Linux (authentification SSH par clé, UFW, Fail2Ban, mises à jour de sécurité automatiques) est entièrement automatisé via Ansible ; les workloads conteneurisés via Docker sont en construction active, avec Kubernetes, GitOps et les outils d'observabilité prévus pour les prochaines phases. Chaque changement est incrémental, reproductible et versionné par conception.",
+        "Des serveurs sur Oracle Cloud, gérés en Infrastructure as Code. La contrainte directrice : si ce n'est pas dans Git, ça n'existe pas. Ansible automatise le durcissement Linux (authentification SSH par clé, UFW, Fail2Ban, mises à jour de sécurité automatiques) et les services Docker. GitHub Actions vérifie les playbooks, construit l'image et déploie le commit exact. Kubernetes et Argo CD sont en cours ; l'observabilité viendra ensuite.",
     },
     rpg: {
       description:
@@ -153,8 +161,8 @@ const fr: Dictionary = {
     typescript: 'Sécurité de typage sur les écrans et les services de sync de l\'app.',
     reactNative: 'Framework principal pour l\'UI d\'audit offline-first.',
     expo: 'Outillage de build et API périphériques (caméra, stockage).',
-    javascript: 'Logique centrale du builder de CV et du moteur de suggestions ATS.',
-    htmlcss: 'Structure et styles pour l\'UI du builder.',
+    javascript: "Écrans React de l'application hors ligne de l'association d'eau.",
+    htmlcss: "Mise en page et styles, pour les écrans en français et en arabe.",
     docker: 'Conteneurisation des services sur les nœuds du homelab.',
     compose: 'Orchestration multi-conteneurs, automatisée via Ansible.',
     ansible: 'Durcissement Linux et playbooks de provisionnement d\'infra.',

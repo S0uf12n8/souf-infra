@@ -125,13 +125,21 @@ const en = {
       description:
         "An offline-first audit platform built for a healthcare ministry field-inspection workflow, where network connectivity is the exception, not the default. Every core action — template loading, form completion, evidence capture — works fully offline; synchronization is a deferred operation resolved server-side via Last-Write-Wins conflict resolution against a Node.js/PostgreSQL backend. The sync queue deduplicates on a composite key, so repeated edits to the same field never produce duplicate writes. Built with React Native, Expo SDK 54, and TypeScript, and documented with the same rigor it's built: known limitations (unencrypted token storage, no automated test coverage yet) are tracked openly rather than hidden.",
     },
-    cvBuilder: {
+    tlxApi: {
       description:
-        "A resume-building tool where the AI assistance runs entirely client-side. TensorFlow.js handles content suggestions and ATS-keyword analysis in the browser, so no resume data is ever sent to a server. Exports to PDF, DOCX, or HTML, with template-based formatting.",
+        "The server side of a road-freight tool: missions, vehicles and drivers, with access decided on the server instead of on each PC. If two people book the same truck at the same moment, only one succeeds. Five roles, account lockout and an audit log; daily encrypted backups; and a pipeline that tests on a real MySQL, scans for secrets and vulnerabilities, and restores a backup on every build. Written alone, after the team desktop app it is based on.",
+    },
+    tlx: {
+      description:
+        "A desktop application for a small road-freight company: missions, vehicle and driver assignment, invoicing, HR and a driver workspace. It refuses overlapping assignments and links every delivered mission to its invoice. Built by a team of six as a university project; I led the GitHub project and worked on administration, the dashboard and users.",
+    },
+    ouat: {
+      description:
+        "An offline web app that runs a water association: members, meter readings, bills, payments and reports, in French and Arabic. It starts with a double-click on Windows, with nothing to install, and keeps its data on the computer.",
     },
     homelab: {
       description:
-        "A production-inspired homelab, built and documented as Infrastructure as Code rather than manually configured. The guiding constraint: if it's not in Git, it doesn't exist. Linux hardening (SSH key auth, UFW, Fail2Ban, automatic security updates) is fully automated via Ansible; containerized workloads via Docker are in active buildout, with Kubernetes, GitOps, and observability tooling staged as the next phases. Every change is incremental, reproducible, and version-controlled by design.",
+        "Servers on Oracle Cloud, managed as Infrastructure as Code. The guiding constraint: if it's not in Git, it doesn't exist. Ansible automates the Linux hardening (SSH key auth, UFW, Fail2Ban, automatic security updates) and the Docker services. GitHub Actions checks the playbooks, builds the image and deploys the exact commit. Kubernetes and Argo CD are in progress; observability comes next.",
     },
     rpg: {
       description:
@@ -151,8 +159,8 @@ const en = {
     typescript: "Type safety across the app's screens and sync services.",
     reactNative: 'Core framework for the offline-first audit UI.',
     expo: 'Build tooling and device APIs (camera, storage).',
-    javascript: 'Core logic for the resume builder and ATS-suggestion engine.',
-    htmlcss: 'Structure and styling for the builder UI.',
+    javascript: "React screens of the offline water association app.",
+    htmlcss: "Layout and styling, for both French and Arabic screens.",
     docker: 'Containerizing services on the homelab nodes.',
     compose: 'Multi-container orchestration, automated via Ansible.',
     ansible: 'Linux hardening and infrastructure provisioning playbooks.',
