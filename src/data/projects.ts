@@ -34,6 +34,8 @@ export interface StackTool {
 }
 
 export const stackTools: StackTool[] = [
+  { tool: 'Java',             icon: 'openjdk',    status: 'RUNNING', project: 'translogix-api',   brief: 'The TransLogix API, and the desktop app before it.' },
+  { tool: 'Python',           icon: 'python',     status: 'RUNNING', project: 'ouatkrazn',        brief: 'Flask backend of the offline water association app.' },
   { tool: 'TypeScript',       icon: 'typescript', status: 'RUNNING', project: 'acomed-mobile',    brief: "Type safety across the app's screens and sync services." },
   { tool: 'React Native',     icon: 'react',      status: 'RUNNING', project: 'acomed-mobile',    brief: 'Core framework for the offline-first audit UI.' },
   { tool: 'Expo (SDK 54)',    icon: 'expo',       status: 'RUNNING', project: 'acomed-mobile',    brief: 'Build tooling and device APIs (camera, storage).' },
@@ -49,7 +51,7 @@ export const projects: Project[] = [
   {
     name: 'ACOMED Mobile',
     description:
-      'An offline-first audit platform built for a healthcare ministry field-inspection workflow, where network connectivity is the exception, not the default. Every core action, template loading, form completion, evidence capture, works fully offline; synchronization is a deferred operation resolved server-side via Last-Write-Wins conflict resolution against a Node.js/PostgreSQL backend. The sync queue deduplicates on a composite key, so repeated edits to the same field never produce duplicate writes. Built with React Native, Expo SDK 54, and TypeScript, and documented with the same rigor it\'s built: known limitations (unencrypted token storage, no automated test coverage yet) are tracked openly rather than hidden.',
+      "The mobile app for a healthcare inspection platform, a final-year team project. Inspectors often work where there is no network, so loading a checklist, answering it and taking photos all work offline. Answers wait in a queue that removes duplicates, then sync to the server on demand, where the most recent version wins.",
     stack: ['React Native', 'Expo SDK 54', 'TypeScript', 'React Navigation v7', 'AsyncStorage'],
     status: 'PUBLIC',
     url: 'https://github.com/ACOMED/acomed-mobile',
@@ -90,7 +92,7 @@ export const projects: Project[] = [
   {
     name: 'rpg-combat-cpp',
     description:
-      'A C++ combat engine built for an OOP coursework project, and as much a systems-coordination exercise as a technical one: repo structure, Makefile, branching strategy, and work-order documentation were set up to keep a team project shippable despite inconsistent collaborator availability.',
+      "A turn-based RPG for the terminal, built by a team for our OOP course: three hero classes, status effects, an inventory and a final boss, on a clear class hierarchy in C++17. I also set up the repository structure and the branch workflow the team used.",
     stack: ['C++'],
     status: 'PUBLIC',
     url: 'https://github.com/S0uf12n8/rpg-combat-cpp',

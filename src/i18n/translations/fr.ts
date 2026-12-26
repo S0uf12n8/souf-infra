@@ -7,9 +7,9 @@ import type { Dictionary } from './en';
 
 const fr: Dictionary = {
   // ---------- document / meta ----------
-  siteTitle: 'Souf · Portfolio DevOps',
+  siteTitle: 'Soufiane Oulkadi · Portfolio DevOps',
   siteDescription:
-    "Souf — étudiant en informatique avec un parcours Systèmes & Réseaux, en route vers DevOps/DevSecOps. Projets de lab, inventaire de la stack et contact.",
+    "Soufiane Oulkadi, étudiant en informatique avec un parcours Systèmes & Réseaux, en route vers DevOps/DevSecOps. Projets de lab, inventaire de la stack et contact.",
   ogLocale: 'fr_FR',
 
   // ---------- nav ----------
@@ -29,7 +29,7 @@ const fr: Dictionary = {
       'Connexion...',
       'Authentifié en tant que S0uf12n8',
       '> whoami',
-      'Souf : étudiant en informatique, parcours technicien Systèmes & Réseaux, vers DevOps/DevSecOps.',
+      'Soufiane Oulkadi : étudiant en informatique, parcours technicien Systèmes & Réseaux, vers DevOps/DevSecOps.',
       '> status',
       'Licence GI dernière année · Faculté de Taroudant, Maroc',
     ],
@@ -46,7 +46,7 @@ const fr: Dictionary = {
     terminalTitle: 'souf@infra: ~/profil',
     downloadCV: '[ Télécharger le CV ]',
     viewProfile: '[ Voir le profil ]',
-    tabs: { about: 'APROPOS', experience: 'Expérience', education: 'Formation' },
+    tabs: { about: 'À propos', experience: 'Expérience', education: 'Formation' },
     tabRailAria: 'Sections du profil',
     whoami: {
       systemStatus: 'System_Status:',
@@ -61,8 +61,8 @@ const fr: Dictionary = {
       targetVal: 'Ingénierie d\'infrastructure',
     },
     contextKicker: '// contexte',
-    bio: 'J\'ai travaillé comme technicien systèmes et réseaux dans une entreprise d\'infrastructure à Casablanca. Le temps d\'apprendre que les problèmes intéressants vivent en amont du matériel, dans les pipelines et l\'infrastructure qui rendent les déploiements reproductibles et les pannes observables. DevOps, c\'est là où ce parcours rencontre la théorie informatique que je termine aujourd\'hui.',
-    cvTitle: 'CV non encore mis en ligne',
+    bio: 'J\'ai travaillé comme technicien systèmes et réseaux dans une entreprise de réseaux à Casablanca. Le temps d\'apprendre que les problèmes intéressants vivent en amont du matériel, dans les pipelines et l\'infrastructure qui rendent les déploiements reproductibles et les pannes observables. DevOps, c\'est là où ce parcours rencontre la théorie informatique que je termine aujourd\'hui.',
+    cvTitle: 'Ouvrir le CV (PDF)',
   },
 
   // experience timeline
@@ -74,10 +74,12 @@ const fr: Dictionary = {
     fullTime: 'temps plein',
     dewebSub1Period: 'Nov 2025 – Jan 2026',
     dewebSub1Points: [
-      'Configuration et administration d\'équipements réseau (switchs, routeurs, VLANs, DHCP, adressage IP)',
-      'Installation et gestion de systèmes de téléphonie IP (comptes SIP, postes, provisioning)',
+      'Configuration et administration de switchs Cisco de niveau 2 : VLANs, adressage IP et règles de commutation',
+      'Gestion de la téléphonie IP sur Avaya IP Office : comptes SIP, postes et dépannage',
+      'Traitement des incidents dans GLPI pour un grand compte, de l\'analyse à la résolution ou à l\'escalade',
+      'Documentation du réseau d\'une usine, avec schémas et procédures',
     ],
-    dewebSub1Skills: ['Windows Server', 'VoIP'],
+    dewebSub1Skills: ['Cisco', 'Avaya', 'GLPI', 'VoIP', 'Windows Server'],
     dewebSub2Title: 'Stagiaire Infra IT & Support',
     intern: 'stage',
     dewebSub2Period: 'Sep 2025 – Nov 2025',
@@ -125,7 +127,7 @@ const fr: Dictionary = {
   projects: {
     acomedMobile: {
       description:
-        "Une plateforme d'audit pensé offline-first pour un workflow d'inspection terrain du ministère de la Santé, où la connectivité réseau est l'exception plutôt que la règle. Toutes les actions clés — chargement des modèles, saisie des formulaires, capture des preuves — fonctionnent intégralement hors ligne ; la synchronisation est une opération différée résolue côté serveur par résolution de conflit Last-Write-Wins contre un backend Node.js/PostgreSQL. La file d'attente de sync se dédoublonne sur une clé composite, donc des éditions répétées du même champ ne produisent jamais d'écritures en double. Construit avec React Native, Expo SDK 54 et TypeScript, et documenté avec la même rigueur qu'il est développé : les limitations connues (stockage des jetons non chiffré, pas encore de couverture de tests automatisés) sont suivies ouvertement plutôt que cachées.",
+        "L'application mobile d'une plateforme d'inspection des établissements de santé, un projet de fin d'études en équipe. Les inspecteurs travaillent souvent sans réseau : charger une grille, y répondre et prendre des photos fonctionne donc hors ligne. Les réponses attendent dans une file sans doublons, puis se synchronisent à la demande avec le serveur, où la version la plus récente l'emporte.",
     },
     tlxApi: {
       description:
@@ -145,7 +147,7 @@ const fr: Dictionary = {
     },
     rpg: {
       description:
-        "Un moteur de combat en C++ construit pour un projet de cours en POO, autant un exercice de coordination d'équipe que technique : structure du repo, Makefile, stratégie de branches et documentation des ordres de travail ont été mis en place pour qu'un projet d'équipe reste livrable malgré une disponibilité irrégulière des contributeurs.",
+        "Un RPG au tour par tour dans le terminal, réalisé en équipe pour notre cours de POO : trois classes de héros, des effets de statut, un inventaire et un boss final, sur une hiérarchie de classes claire en C++17. J'ai aussi mis en place la structure du dépôt et le travail par branches de l'équipe.",
     },
   },
 
@@ -158,6 +160,8 @@ const fr: Dictionary = {
 
   // stack tool briefs
   stackBriefs: {
+    java: 'L\'API TransLogix, et l\'application de bureau qui l\'a précédée.',
+    python: 'Backend Flask de l\'application hors ligne de l\'association d\'eau.',
     typescript: 'Sécurité de typage sur les écrans et les services de sync de l\'app.',
     reactNative: 'Framework principal pour l\'UI d\'audit offline-first.',
     expo: 'Outillage de build et API périphériques (caméra, stockage).',
@@ -182,7 +186,7 @@ const fr: Dictionary = {
 
   // ---------- footer ----------
   footer: {
-    built: '© 2026 Souf · construit avec Astro',
+    built: '© 2026 Soufiane Oulkadi · construit avec Astro',
     lastDeployed: 'dernier déploiement :',
   },
 

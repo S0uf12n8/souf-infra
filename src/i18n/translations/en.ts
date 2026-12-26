@@ -5,9 +5,9 @@
 
 const en = {
   // ---------- document / meta ----------
-  siteTitle: 'Souf · DevOps Portfolio',
+  siteTitle: 'Soufiane Oulkadi · DevOps Portfolio',
   siteDescription:
-    "Souf — CS student with a Systems & Network background building toward DevOps/DevSecOps. Lab projects, stack inventory, and contact.",
+    "Soufiane Oulkadi, CS student with a Systems & Network background building toward DevOps/DevSecOps. Lab projects, stack inventory, and contact.",
   ogLocale: 'en_US',
 
   // ---------- nav ----------
@@ -27,7 +27,7 @@ const en = {
       'Connecting...',
       'Authenticated as S0uf12n8',
       '> whoami',
-      'Souf: CS student with a Systems & Network technician background, building toward DevOps/DevSecOps.',
+      'Soufiane Oulkadi: CS student with a Systems & Network technician background, building toward DevOps/DevSecOps.',
       '> status',
       'Final-year Licence GI · Faculty of Taroudant, Morocco',
     ],
@@ -60,7 +60,7 @@ const en = {
     },
     contextKicker: '// context',
     bio: 'Worked as a systems & network technician at a networking enterprise in Casablanca. It was enough time to learn that the interesting problems live upstream of the hardware, in the pipelines and infrastructure that make deployments repeatable and failures observable. DevOps is where that background meets the CS theory I\'m finishing now.',
-    cvTitle: 'CV upload pending',
+    cvTitle: 'Open the CV (PDF)',
   },
 
   // experience timeline
@@ -72,10 +72,12 @@ const en = {
     fullTime: 'full-time',
     dewebSub1Period: 'Nov 2025 – Jan 2026',
     dewebSub1Points: [
-      'Configuration and administration of network equipment (switches, routers, VLANs, DHCP, IP addressing)',
-      'Installation and management of IP telephony systems (SIP accounts, extensions, provisioning)',
+      'Configured and administered Cisco Layer 2 switches: VLANs, IP addressing and switching policies',
+      'Managed IP telephony on Avaya IP Office: SIP accounts, extensions and troubleshooting',
+      'Handled incidents in GLPI for a large enterprise client, from analysis to resolution or escalation',
+      'Documented the network of an industrial factory, with diagrams and procedures',
     ],
-    dewebSub1Skills: ['Windows Server', 'VoIP'],
+    dewebSub1Skills: ['Cisco', 'Avaya', 'GLPI', 'VoIP', 'Windows Server'],
     dewebSub2Title: 'IT Infrastructure & Support Intern',
     intern: 'intern',
     dewebSub2Period: 'Sep 2025 – Nov 2025',
@@ -123,7 +125,7 @@ const en = {
   projects: {
     acomedMobile: {
       description:
-        "An offline-first audit platform built for a healthcare ministry field-inspection workflow, where network connectivity is the exception, not the default. Every core action — template loading, form completion, evidence capture — works fully offline; synchronization is a deferred operation resolved server-side via Last-Write-Wins conflict resolution against a Node.js/PostgreSQL backend. The sync queue deduplicates on a composite key, so repeated edits to the same field never produce duplicate writes. Built with React Native, Expo SDK 54, and TypeScript, and documented with the same rigor it's built: known limitations (unencrypted token storage, no automated test coverage yet) are tracked openly rather than hidden.",
+        "The mobile app for a healthcare inspection platform, a final-year team project. Inspectors often work where there is no network, so loading a checklist, answering it and taking photos all work offline. Answers wait in a queue that removes duplicates, then sync to the server on demand, where the most recent version wins.",
     },
     tlxApi: {
       description:
@@ -143,7 +145,7 @@ const en = {
     },
     rpg: {
       description:
-        "A C++ combat engine built for an OOP coursework project, and as much a systems-coordination exercise as a technical one: repo structure, Makefile, branching strategy, and work-order documentation were set up to keep a team project shippable despite inconsistent collaborator availability.",
+        "A turn-based RPG for the terminal, built by a team for our OOP course: three hero classes, status effects, an inventory and a final boss, on a clear class hierarchy in C++17. I also set up the repository structure and the branch workflow the team used.",
     },
   },
 
@@ -156,6 +158,8 @@ const en = {
 
   // stack tool briefs
   stackBriefs: {
+    java: 'The TransLogix API, and the desktop app before it.',
+    python: 'Flask backend of the offline water association app.',
     typescript: "Type safety across the app's screens and sync services.",
     reactNative: 'Core framework for the offline-first audit UI.',
     expo: 'Build tooling and device APIs (camera, storage).',
@@ -180,7 +184,7 @@ const en = {
 
   // ---------- footer ----------
   footer: {
-    built: '© 2026 Souf · built with Astro',
+    built: '© 2026 Soufiane Oulkadi · built with Astro',
     lastDeployed: 'last deployed:',
   },
 
