@@ -64,7 +64,7 @@ Edit `src/data/projects.ts` — add an entry with `name`, `description`, `stack[
 
 - Set `PORTFOLIO_URL` only for a custom domain. On Vercel, the site address is picked up automatically.
 - Set `PUBLIC_FORMSPREE_URL` to show the contact form. Without it, the form stays hidden.
-- The CV is `public/cv.pdf`. Replace that file to update it.
+- The CV is `public/cv.pdf`. To update it, edit `cv/cv.html`, then print it to PDF from Chrome (A4, no headers or footers).
 
 ## License
 

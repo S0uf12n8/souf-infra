@@ -1,0 +1,111 @@
+<!doctype html>
+<!-- Source of public/cv.pdf. To rebuild: open in Chrome, Print, Save as PDF, A4, no headers or footers. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Soufiane Oulkadi - CV</title>
+<style>
+  @page { size: A4; margin: 10mm 15mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 9.1pt/1.27 Cambria, Georgia, serif; color: #1a1a1a; }
+  a { color: #1f4e79; text-decoration: none; }
+  header { text-align: center; }
+  h1 { font-size: 21pt; line-height: 1.1; color: #17406d; }
+  .role { font-size: 11pt; color: #555; margin: 1pt 0 3pt; }
+  h2 { font-size: 11.5pt; color: #17406d; border-bottom: .6pt solid #b5b5b5; margin: 6pt 0 3pt; padding-bottom: 1pt; }
+  .row { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  h3 { font-size: 10.2pt; }
+  .date { font-style: italic; color: #555; white-space: nowrap; }
+  .sub { color: #1f4e79; }
+  .item { margin-bottom: 3.5pt; break-inside: avoid; }
+  ul { padding-left: 12pt; }
+  li::marker { color: #1f4e79; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Soufiane Oulkadi</h1>
+  <p class="role">Computer Engineering Student – DevOps / Network Engineering</p>
+  <p>Morocco | <a href="mailto:oulkadi.soufiane1@gmail.com">oulkadi.soufiane1@gmail.com</a> | <a href="https://souf-infra.vercel.app">souf-infra.vercel.app</a> | <a href="https://github.com/S0uf12n8">github.com/S0uf12n8</a></p>
+</header>
+
+<h2>Profile</h2>
+<p>Final-year Computer Engineering student and former network and IT technician, with five months of enterprise experience in Cisco switching, Avaya telephony and IT support. I build DevOps skills on real projects: servers on Oracle Cloud managed with Ansible and deployed by GitHub Actions, and a Spring Boot API with a tested, security-scanned pipeline. Looking for DevOps, system administration and network engineering roles.</p>
+
+<h2>Professional Experience</h2>
+<div class="item">
+  <div class="row"><h3>Network and IT Technician</h3><span class="date">Nov 2025 – Jan 2026</span></div>
+  <p class="sub">DEWEB Technology, Casablanca</p>
+  <ul>
+    <li>Moved from intern to full-time technician within two months.</li>
+    <li>Configured and administered Cisco Layer 2 switches: VLANs, IP addressing and switching policies.</li>
+    <li>Handled incidents in GLPI for SGTM, a large enterprise client: analysis, resolution and escalation.</li>
+    <li>Administered telephony on Avaya IP Office: SIP accounts, extensions and troubleshooting.</li>
+    <li>Documented an industrial factory's network, with diagrams and operating procedures.</li>
+    <li>Deployed Grandstream and other hardware at client sites, and supported racks, UPS units and switches.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>IT Infrastructure and Support Intern</h3><span class="date">Sep 2025 – Nov 2025</span></div>
+  <p class="sub">DEWEB Technology, Casablanca</p>
+  <ul><li>Assisted with VLANs, IP addressing and on-site work, and documented incidents for the field teams.</li></ul>
+</div>
+<div class="item">
+  <div class="row"><h3>Networking and CCTV Intern</h3><span class="date">Feb 2023 – Mar 2023</span></div>
+  <p class="sub">Access Point IT, Taroudant</p>
+  <ul><li>Helped configure network devices and Wi-Fi, and install and maintain CCTV systems.</li></ul>
+</div>
+
+<h2>Projects</h2>
+<div class="item">
+  <div class="row"><h3>Homelab-as-Code</h3><a href="https://github.com/S0uf12n8/homelab-as-code">github.com/S0uf12n8/homelab-as-code</a></div>
+  <p class="sub">Independent project: Ansible, Docker, GitHub Actions, Oracle Cloud</p>
+  <ul>
+    <li>Automated Linux hardening with Ansible: SSH keys only, UFW, Fail2Ban, automatic security updates and time sync.</li>
+    <li>Built a pipeline that checks the playbooks, builds an ARM64 image and deploys the exact commit to the server.</li>
+    <li>In progress: Kubernetes (k3s) and Argo CD. Next: monitoring with Prometheus and Grafana.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>TransLogix API</h3><span class="date">In progress</span></div>
+  <p class="sub">Independent project: Java 21, Spring Boot, MySQL, Docker, GitHub Actions</p>
+  <ul>
+    <li>Server for a road-freight tool: five roles, account lockout, an audit log, and no double booking of a truck or driver.</li>
+    <li>Every build tests on a real MySQL, scans for secrets and vulnerabilities, and restores an encrypted backup.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>TransLogix desktop app</h3><span class="date">2026</span></div>
+  <p class="sub">University project, team of six: Java 21, JavaFX, MySQL</p>
+  <ul><li>Led the GitHub project and worked on administration, the dashboard and user management.</li></ul>
+</div>
+<div class="item">
+  <div class="row"><h3>ACOMED Mobile</h3><a href="https://github.com/ACOMED/acomed-mobile">github.com/ACOMED/acomed-mobile</a></div>
+  <p class="sub">Mobile Lead, final-year team project: React Native, Expo, TypeScript</p>
+  <ul>
+    <li>Led the mobile app of a healthcare inspection platform, designed to work without a network connection.</li>
+    <li>Built offline checklists, photo evidence and a sync queue that removes duplicates before sending to the server.</li>
+  </ul>
+</div>
+<div class="item">
+  <div class="row"><h3>Ragnarok, a terminal RPG</h3><a href="https://github.com/S0uf12n8/rpg-combat-cpp">github.com/S0uf12n8/rpg-combat-cpp</a></div>
+  <p class="sub">Team Lead, semester project: C++17, CMake</p>
+  <ul><li>Turn-based combat game built on inheritance, polymorphism and operator overloading.</li></ul>
+</div>
+
+<h2>Education</h2>
+<div class="row"><p><b>Bachelor's Degree in Computer Engineering</b> (Licence Génie Informatique), Université Ibn Zohr</p><span class="date">2023 – 2027, final year</span></div>
+<div class="row"><p><b>Specialized Technician, Systems and Networks</b> (DTS), ISTA NTIC Taroudant</p><span class="date">2021 – 2023</span></div>
+
+<h2>Skills</h2>
+<ul>
+  <li><b>Networking:</b> TCP/IP, VLANs, Layer 2 switching, DHCP, DNS, basic routing, VoIP (Avaya IP Office); Cisco and Grandstream</li>
+  <li><b>Systems:</b> Linux (users, permissions, firewall, systemd), Windows Server (AD, DNS, DHCP, GPO), VMware, VirtualBox, Azure</li>
+  <li><b>DevOps and security:</b> Ansible, Docker, GitHub Actions, Git, Fail2Ban, UFW, Fortinet, Wireshark, Nmap</li>
+  <li><b>Programming:</b> Java, Python, C, C++, TypeScript, SQL (MySQL, SQLite), Bash, PowerShell</li>
+</ul>
+
+<h2>Languages</h2>
+<p>Arabic: native | French: intermediate (B2) | English: advanced (C1) | Driving licence B (2023)</p>
+</body>
+</html>
